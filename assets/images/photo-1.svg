@@ -1,0 +1,16 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" role="img" aria-labelledby="title desc">
+  <title id="title">Placeholder memory photo one</title>
+  <desc id="desc">A soft abstract birthday placeholder image.</desc>
+  <defs>
+    <linearGradient id="bg" x1="0" x2="1" y1="0" y2="1">
+      <stop stop-color="#ff8db6"/>
+      <stop offset="0.52" stop-color="#ffd166"/>
+      <stop offset="1" stop-color="#8af3d2"/>
+    </linearGradient>
+  </defs>
+  <rect width="900" height="900" rx="72" fill="url(#bg)"/>
+  <circle cx="690" cy="210" r="150" fill="#fff" opacity="0.24"/>
+  <circle cx="250" cy="650" r="210" fill="#24143d" opacity="0.16"/>
+  <path d="M248 468c86-148 318-148 404 0 30 52 24 123-16 168-82 92-238 92-320 0-40-45-46-116-16-168Z" fill="#fff8ff" opacity="0.78"/>
+  <text x="450" y="794" text-anchor="middle" fill="#24143d" font-family="Arial, sans-serif" font-size="54" font-weight="700">Replace Photo</text>
+</svg>

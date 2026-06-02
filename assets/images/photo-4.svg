@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" role="img" aria-labelledby="title desc">
+  <title id="title">Placeholder memory photo four</title>
+  <desc id="desc">A celebratory placeholder image with stars.</desc>
+  <rect width="900" height="900" rx="72" fill="#2b1848"/>
+  <path d="m450 118 46 140 148-2-121 86 48 140-121-88-121 88 48-140-121-86 148 2Z" fill="#ffd166"/>
+  <circle cx="162" cy="210" r="44" fill="#ff7aa8"/>
+  <circle cx="724" cy="242" r="58" fill="#8af3d2"/>
+  <circle cx="210" cy="632" r="70" fill="#9bd7ff"/>
+  <circle cx="704" cy="650" r="76" fill="#ff8db6"/>
+  <text x="450" y="794" text-anchor="middle" fill="#fff8ff" font-family="Arial, sans-serif" font-size="54" font-weight="700">Replace Photo</text>
+</svg>

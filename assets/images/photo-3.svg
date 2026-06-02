@@ -1,0 +1,11 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" role="img" aria-labelledby="title desc">
+  <title id="title">Placeholder memory photo three</title>
+  <desc id="desc">A soft floral-style placeholder image.</desc>
+  <rect width="900" height="900" rx="72" fill="#fff8ff"/>
+  <circle cx="450" cy="428" r="132" fill="#ffd166"/>
+  <circle cx="318" cy="330" r="132" fill="#ff7aa8" opacity="0.82"/>
+  <circle cx="582" cy="330" r="132" fill="#8af3d2" opacity="0.82"/>
+  <circle cx="318" cy="558" r="132" fill="#9bd7ff" opacity="0.82"/>
+  <circle cx="582" cy="558" r="132" fill="#ff8db6" opacity="0.82"/>
+  <text x="450" y="794" text-anchor="middle" fill="#24143d" font-family="Arial, sans-serif" font-size="54" font-weight="700">Replace Photo</text>
+</svg>

@@ -1,0 +1,9 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 900" role="img" aria-labelledby="title desc">
+  <title id="title">Placeholder memory photo two</title>
+  <desc id="desc">A dreamy abstract placeholder image.</desc>
+  <rect width="900" height="900" rx="72" fill="#24143d"/>
+  <path d="M0 570c160-116 264-60 398-118 142-62 178-194 502-146v594H0Z" fill="#9bd7ff" opacity="0.82"/>
+  <path d="M0 700c180-94 290-20 450-70s232-156 450-80v350H0Z" fill="#ff7aa8" opacity="0.8"/>
+  <circle cx="230" cy="250" r="116" fill="#ffd166"/>
+  <text x="450" y="794" text-anchor="middle" fill="#fff8ff" font-family="Arial, sans-serif" font-size="54" font-weight="700">Replace Photo</text>
+</svg>

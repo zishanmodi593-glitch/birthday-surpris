@@ -1,0 +1,76 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="theme-color" content="#24143d">
+  <title>Birthday Surprise</title>
+  <link rel="stylesheet" href="css/styles.css">
+</head>
+<body>
+  <!-- Decorative background layers stay behind the whole experience. -->
+  <div class="aurora" aria-hidden="true"></div>
+  <canvas id="particleCanvas" aria-hidden="true"></canvas>
+  <canvas id="fireworksCanvas" aria-hidden="true"></canvas>
+
+  <main class="app-shell">
+    <!-- The progress bar tells the visitor how many tiny surprises are still waiting. -->
+    <header class="top-bar" aria-live="polite">
+      <div class="progress-copy">
+        <span id="stepLabel">A little magic is waiting</span>
+        <strong id="remainingLabel">10 surprises remain</strong>
+      </div>
+      <div class="progress-track" aria-hidden="true">
+        <span id="progressFill"></span>
+      </div>
+    </header>
+
+    <!-- The welcome screen is the only thing shown at first. -->
+    <section class="screen welcome-screen is-active" id="welcomeScreen">
+      <p class="eyebrow">For my sister</p>
+      <h1>A Birthday Secret</h1>
+      <p class="intro">I made a tiny world of memories, wishes, and sparkles. Open it slowly.</p>
+      <button class="primary-button" id="beginButton" type="button">
+        <span>Tap to Begin</span>
+      </button>
+    </section>
+
+    <!-- JavaScript fills this area with one surprise card at a time. -->
+    <section class="screen surprise-screen" id="surpriseScreen" aria-live="polite">
+      <div class="surprise-card" id="surpriseCard"></div>
+      <button class="next-button" id="nextButton" type="button">Reveal Next Surprise</button>
+    </section>
+
+    <!-- The gift appears after the tenth surprise, just before the finale. -->
+    <section class="screen gift-screen" id="giftScreen">
+      <p class="eyebrow">One last thing</p>
+      <h2>There is a gift waiting for you</h2>
+      <button class="gift-box" id="giftButton" type="button" aria-label="Open the birthday gift">
+        <span class="gift-lid"></span>
+        <span class="gift-body"></span>
+        <span class="gift-ribbon-v"></span>
+        <span class="gift-ribbon-h"></span>
+      </button>
+      <p class="hint">Tap the gift box</p>
+    </section>
+
+    <!-- The finale is intentionally bigger and brighter than the other moments. -->
+    <section class="screen final-screen" id="finalScreen">
+      <div class="photo-orbit" aria-hidden="true">
+        <img src="assets/images/IMG_20230116_185848.jpg" alt="">
+        <img src="assets/images/IMG-20260602-WA0001.jpg" alt="">
+        <img src="assets/images/IMG-20260602-WA0029.jpg" alt="">
+        <img src="assets/images/IMG-20260602-WA0012.jpg" alt="">
+      </div>
+      <p class="eyebrow">Today is all yours</p>
+      <h2>Happy Birthday, Sister!</h2>
+      <p class="final-message">
+        May your year feel gentle, brave, bright, and full of moments that remind you how loved you are.
+      </p>
+      <button class="primary-button ghost-button" id="restartButton" type="button">Replay the Magic</button>
+    </section>
+  </main>
+
+  <script src="js/script.js"></script>
+</body>
+</html>
